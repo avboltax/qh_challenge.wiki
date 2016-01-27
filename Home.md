@@ -14,4 +14,4 @@ where:
 * The csv to parse should be specified via the command line argument '--csv'.
 * The config file file should be specified via the command line argument '--config'.  If no config is specified, the csv will be be saved, as is, to the database. 
 
-A sample execution might look like: `python parser.py --csv 'sample.csv' --name 'sample' --config 'config.json' --sample outfile.csv`
+A sample execution might look like: `python parser.py --csv 'sample.csv' --name 'sample' --config 'config.json' --sample 'outfile.csv'`
