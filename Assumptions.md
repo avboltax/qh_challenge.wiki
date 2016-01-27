@@ -7,3 +7,4 @@
 1. sampling rows need only occur by index or by random percentage
 1. no operations will need to be performed on columns or rows that don't exist (ie. performing hash on column 8 when input csv contains only 3 columns)
 1. program can be run from command line
+1. the input csv contains only strings or ints
